@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const SITE_NAME = "New Life Consulting";
 const SITE_URL = process.env.SITE_URL || "https://www.newlifeconsulting.com";
-const DEFAULT_DESCRIPTION = "Expert credit consulting for everyday people. Transform your financial future with a team that cares.";
+const DEFAULT_DESCRIPTION = "Credit education and consulting for everyday people. Rebuild your credit. Reclaim your future.";
 const LOGO_URL = `${SITE_URL}/images/Screenshot_20260627_184529_209.jpg`;
 
 interface PageMetadata {
@@ -78,7 +78,7 @@ export function buildOrganizationSchema() {
       addressCountry: "US",
     },
     areaServed: "US",
-    serviceType: ["Credit Consulting", "Credit Repair", "Financial Planning", "Debt Management"],
+    serviceType: ["Credit Consulting", "Credit Education", "Dispute Guidance", "Credit Profile Optimization"],
     sameAs: [],
     contactPoint: {
       "@type": "ContactPoint",
@@ -153,7 +153,7 @@ export function buildLocalBusinessSchema() {
       addressCountry: "US",
     },
     areaServed: "US",
-    serviceType: ["Credit Consulting", "Credit Repair", "Financial Planning", "Debt Management"],
+    serviceType: ["Credit Consulting", "Credit Education", "Dispute Guidance", "Credit Profile Optimization"],
     priceRange: "$$",
     image: LOGO_URL,
     sameAs: [],

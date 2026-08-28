@@ -94,7 +94,7 @@ export default function NewsletterPopup() {
           </div>
 
           <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground mb-3">
-            The Credit Checklist 2,400+ People Used to Raise Their Scores
+            The Credit Checklist People Used to Raise Their Scores
           </h2>
           <p className="font-body text-gray-500 mb-2 leading-relaxed">
             New Life Consulting's <strong className="text-foreground">5-step credit repair checklist</strong>. The same one our clients used to boost their scores, delivered free to your inbox.
@@ -138,7 +138,7 @@ export default function NewsletterPopup() {
           </form>
 
           <p className="font-body text-xs text-gray-400 text-center mt-4">
-            Trusted by 2,400+ people improving their credit.
+            Trusted by people improving their credit.
           </p>
         </div>
       </div>

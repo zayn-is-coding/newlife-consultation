@@ -1,19 +1,19 @@
 export const faqs = [
   {
     q: "How fast will my credit improve?",
-    a: "Most clients see their first deletions within 45 days. Full improvements typically take 3-6 months. We start by pulling your reports, identifying inaccuracies, and filing disputes with all three bureaus. The sooner we start, the sooner you'll see progress.",
+    a: "Most clients see their first improvements within 45 days. Full results typically take 3-6 months. We start by reviewing your reports, identifying inaccuracies, and guiding you through the dispute process. The sooner we start, the sooner you'll see progress.",
   },
   {
     q: "What if my score is really bad?",
-    a: "We've taken clients from the 400s to 700+. No credit situation is too difficult. The sooner we start, the sooner you'll see improvement.",
+    a: "No credit situation is too difficult. We've helped clients at all score levels make meaningful progress. The sooner we start, the sooner you'll see improvement.",
   },
   {
     q: "Do I need to pay upfront?",
-    a: "No. We offer flexible payment options so you can get started without financial stress. Our pricing is transparent, with no hidden fees and no surprises. We'll walk you through everything during your free consultation so you know exactly what to expect.",
+    a: "No. We offer flexible options to get started without financial stress. Our pricing is transparent, with no hidden fees and no surprises. We'll walk you through everything during your consultation so you know exactly what to expect.",
   },
   {
     q: "Will this affect my credit negatively?",
-    a: "No. Our dispute process is fully compliant with the Fair Credit Reporting Act (FCRA). Disputing inaccuracies is your legal right and does not harm your score. In fact, removing negative items typically improves your score.",
+    a: "No. Our approach is fully compliant with the Fair Credit Reporting Act (FCRA). Disputing inaccuracies is your legal right and does not harm your score. In fact, removing negative items typically improves your score.",
   },
   {
     q: "How do I know what's on my report?",
@@ -21,22 +21,22 @@ export const faqs = [
   },
   {
     q: "Do you work with all three credit bureaus?",
-    a: "Yes. We dispute with Equifax, Experian, and TransUnion simultaneously. If a bureau fails to respond or verify an item within 30 days, it must be deleted. We track every dispute and keep you updated on progress.",
+    a: "Yes. We guide you through disputes with Equifax, Experian, and TransUnion simultaneously. If a bureau fails to respond or verify an item within 30 days, it must be deleted. We track every dispute and keep you updated on progress.",
   },
   {
     q: "Do you guarantee results?",
-    a: "We've helped 500+ clients raise their scores. We can't guarantee specific numbers, but we guarantee our best effort and full transparency throughout the process.",
+    a: "We can't guarantee specific score numbers, but we guarantee our best effort and full transparency throughout the process. Our education-first approach empowers you with the knowledge to make informed decisions.",
   },
   {
     q: "What if I can't afford the monthly plan?",
-    a: "We offer flexible payment options and can work with your budget. The Assessment is a great one-time option to get started, and we can discuss monthly plans from there.",
+    a: "We offer flexible options and can work with your budget. Our consultation is a great way to get started, and we can discuss what makes the most sense for your situation.",
   },
   {
     q: "Can I cancel anytime?",
-    a: "Yes. Our monthly plans have no long-term contracts. You can cancel anytime with no penalties. We want you to stay because you're seeing results, not because you're locked in.",
+    a: "Yes. Our programs have no long-term contracts. You can cancel anytime with no penalties. We want you to stay because you're seeing results, not because you're locked in.",
   },
   {
-    q: "How does the free consultation work?",
+    q: "How does the consultation work?",
     a: "It's a no-pressure 30-minute call where we discuss your credit situation, goals, and what options make the most sense for you. There's no obligation to sign up for anything.",
   },
   {
@@ -45,19 +45,19 @@ export const faqs = [
   },
   {
     q: "Do I have to be present for disputes?",
-    a: "Not at all. Once we have your authorization, we handle everything. You'll receive monthly updates on progress, but you won't need to make calls or send letters yourself.",
+    a: "Not at all. Once we have your authorization, we guide you through the process. You'll receive updates on progress, but you won't need to make calls or send letters yourself.",
   },
   {
     q: "Can you help with mortgage preparation?",
-    a: "Yes. We have a dedicated mortgage readiness program that helps you get your credit score where it needs to be before you apply. The earlier you start, the more time you have to improve.",
+    a: "Yes. We have a mortgage readiness approach that helps you get your credit score where it needs to be before you apply. The earlier you start, the more time you have to improve.",
   },
   {
     q: "How do you differ from DIY credit repair?",
-    a: "DIY repair can work, but it takes years. Our clients see results in months because we've done this 500+ times. We know the laws, the tactics, and the timelines.",
+    a: "DIY repair can work, but it takes years. Our clients see results faster because we've done this many times. We know the laws, the tactics, and the timelines.",
   },
   {
     q: "What happens after my score improves?",
-    a: "We don't just fix your credit and disappear. We help you maintain it with ongoing monitoring tips, financial literacy sessions, and a plan to keep your score trending upward.",
+    a: "We don't just fix your credit and disappear. We help you maintain it with ongoing monitoring tips, credit education, and a plan to keep your score trending upward.",
   },
   {
     q: "Can I add my spouse or family member?",

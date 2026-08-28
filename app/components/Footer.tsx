@@ -26,7 +26,7 @@ export default function Footer() {
               </Link>
             </h3>
             <p className="font-body text-gray-400 text-sm leading-relaxed mb-6">
-              Expert credit consulting for everyday people. Transform your financial future with a team that cares.
+              Credit education and consulting for everyday people. Rebuild your credit. Reclaim your future.
             </p>
             <div className="flex gap-3">
               {[
@@ -56,12 +56,10 @@ export default function Footer() {
             <h4 className="font-display font-semibold text-sm uppercase tracking-wider mb-4 text-gray-300">Services</h4>
             <ul className="space-y-2.5">
               {[
-                { label: "Credit Score Analysis", href: "/services#credit-analysis" },
-                { label: "Credit Repair", href: "/services#credit-repair" },
-                { label: "Financial Planning", href: "/services#financial-planning" },
-                { label: "Debt Management", href: "/services#debt-management" },
-                { label: "Financial Literacy", href: "/services#financial-literacy" },
-                { label: "Expert Consulting", href: "/services#consulting" },
+                { label: "Credit File Analysis", href: "/services#credit-analysis" },
+                { label: "Dispute Guidance", href: "/services#credit-repair" },
+                { label: "Credit Profile Optimization", href: "/services#debt-management" },
+                { label: "Credit Mentoring", href: "/services#consulting" },
               ].map((item) => (
                 <li key={item.label}>
                   <Link href={item.href} className="font-body text-sm text-gray-400 hover:text-secondary transition-colors duration-200">{item.label}</Link>

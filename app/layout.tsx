@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     default: "New Life Consulting | Credit Consulting for Everyday People",
     template: "%s | New Life Consulting",
   },
-  description: "Expert credit consulting for everyday people. Transform your financial future with a team that cares. Credit repair, financial planning, and debt management.",
+  description: "Credit education and consulting for everyday people. Rebuild your credit. Reclaim your future. Credit consulting, dispute guidance, and credit profile optimization.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
     siteName: "New Life Consulting",

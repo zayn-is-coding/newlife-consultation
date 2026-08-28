@@ -49,7 +49,7 @@ export default function NewsletterSignup() {
         New Life Credit Guide
       </h4>
       <p className="font-body text-sm text-gray-400 mb-4 leading-relaxed">
-        The 5-step checklist that helped 2,400+ people raise their credit scores. Free from New Life Consulting.
+        The 5-step checklist that helped people raise their credit scores. Free from New Life Consulting.
       </p>
       <form onSubmit={handleSubmit} className="flex gap-2">
         <input

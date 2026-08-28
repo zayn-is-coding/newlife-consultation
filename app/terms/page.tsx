@@ -48,7 +48,7 @@ export default function TermsAndConditions() {
             <div>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">2. Services Provided</h2>
               <p className="mb-4">
-                New Life Consulting provides credit consulting services including but not limited to credit score analysis, credit repair, financial planning, debt management, financial literacy education, and expert consulting. The specific scope of services is outlined in individual agreements or proposals provided to clients.
+                New Life Consulting provides credit consulting services including but not limited to credit file analysis, dispute guidance and education, credit profile optimization, and credit mentoring. The specific scope of services is outlined in individual agreements or proposals provided to clients.
               </p>
             </div>
 

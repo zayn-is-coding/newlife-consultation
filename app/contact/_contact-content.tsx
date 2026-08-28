@@ -39,75 +39,20 @@ const MAX_CHARS = 500;
 const MIN_CHARS = 10;
 
 const SERVICES = [
-  { value: "credit-analysis", label: "Credit Score Analysis" },
-  { value: "credit-repair", label: "Credit Repair" },
-  { value: "financial-planning", label: "Financial Planning" },
-  { value: "debt-management", label: "Debt Management" },
-  { value: "financial-literacy", label: "Financial Literacy" },
-  { value: "consulting", label: "Expert Consulting" },
+  { value: "credit-analysis", label: "Credit File Analysis" },
+  { value: "credit-repair", label: "Dispute Guidance & Education" },
+  { value: "debt-management", label: "Credit Profile Optimization" },
+  { value: "consulting", label: "Credit Mentoring" },
+  { value: "credit-monitoring", label: "Credit Monitoring Service" },
   { value: "other", label: "Not sure yet" },
 ];
 
 const PLAN_CONFIG: Record<string, { type: "plan" | "service" | "consultation"; service: string; heading: string; subheading: string; planName: string; price: string; period: string; features: string[]; dropdownLabel: string; defaultMessage: string; badge?: string }> = {
-  assessment: {
-    type: "plan",
-    service: "credit-analysis",
-    heading: "Get Started with Credit Assessment",
-    subheading: "A one-time deep dive into your credit report from all three bureaus.",
-    planName: "Credit Assessment",
-    price: "$99",
-    period: "one-time",
-    features: [
-      "Full credit report review (all 3 bureaus)",
-      "Score factor analysis",
-      "Personalized action plan",
-      "30-minute consultation call",
-    ],
-    dropdownLabel: "Credit Assessment ($99)",
-    defaultMessage: "Hi, I'm interested in the Credit Assessment plan ($99). I'd like to schedule my credit report review and consultation call. Please reach out to get started.",
-  },
-  repair: {
-    type: "plan",
-    service: "credit-repair",
-    heading: "Get Started with Credit Repair",
-    subheading: "Ongoing support to dispute errors and boost your score.",
-    planName: "Credit Repair Program",
-    price: "$299",
-    period: "/mo",
-    badge: "Most Popular",
-    features: [
-      "Everything in Assessment",
-      "Unlimited dispute assistance",
-      "Monthly progress reports",
-      "Creditor negotiations",
-      "Dedicated support line",
-    ],
-    dropdownLabel: "Credit Repair Program ($299/mo)",
-    defaultMessage: "Hi, I'm interested in the Credit Repair Program ($299/mo). I'd like to start the dispute process and work on improving my credit score. Please reach out to get started.",
-  },
-  freedom: {
-    type: "plan",
-    service: "financial-planning",
-    heading: "Get Started with Financial Freedom",
-    subheading: "Complete transformation with planning, budgeting, and wealth building.",
-    planName: "Financial Freedom",
-    price: "$499",
-    period: "one-time",
-    features: [
-      "Everything in Repair",
-      "Financial planning session",
-      "Custom budget & savings plan",
-      "Debt management strategy",
-      "Wealth building roadmap",
-    ],
-    dropdownLabel: "Financial Freedom ($499)",
-    defaultMessage: "Hi, I'm interested in the Financial Freedom plan ($499). I'd like to get started with financial planning, budgeting, and debt management. Please reach out to discuss next steps.",
-  },
   consultation: {
     type: "consultation",
     service: "",
-    heading: "Book Your Free Consultation",
-    subheading: "We'll tell you exactly where your credit stands and what to do next.",
+    heading: "Schedule Your Consultation",
+    subheading: "We'll review your credit situation and outline clear next steps.",
     planName: "",
     price: "",
     period: "",
@@ -118,74 +63,62 @@ const PLAN_CONFIG: Record<string, { type: "plan" | "service" | "consultation"; s
   "credit-analysis": {
     type: "service",
     service: "credit-analysis",
-    heading: "Inquire about Credit Score Analysis",
+    heading: "Inquire about Credit File Analysis",
     subheading: "Full breakdown of your credit report from all three bureaus.",
     planName: "",
     price: "",
     period: "",
     features: [],
     dropdownLabel: "",
-    defaultMessage: "Hi, I'd like to learn more about the Credit Score Analysis service. Could you walk me through what's included and how to get started?",
+    defaultMessage: "Hi, I'd like to learn more about the Credit File Analysis service. Could you walk me through what's included and how to get started?",
   },
   "credit-repair": {
     type: "service",
     service: "credit-repair",
-    heading: "Inquire about Credit Repair",
-    subheading: "We handle the entire dispute process with all three bureaus.",
+    heading: "Inquire about Dispute Guidance",
+    subheading: "We guide you through the dispute process with compliance at the forefront.",
     planName: "",
     price: "",
     period: "",
     features: [],
     dropdownLabel: "",
-    defaultMessage: "Hi, I'd like to learn more about the Credit Repair service. Could you walk me through the dispute process and how to get started?",
-  },
-  "financial-planning": {
-    type: "service",
-    service: "financial-planning",
-    heading: "Inquire about Financial Planning",
-    subheading: "Build a real financial plan covering budgeting, saving, and investing.",
-    planName: "",
-    price: "",
-    period: "",
-    features: [],
-    dropdownLabel: "",
-    defaultMessage: "Hi, I'd like to learn more about Financial Planning. Could you walk me through what's included and how to get started?",
+    defaultMessage: "Hi, I'd like to learn more about Dispute Guidance & Education. Could you walk me through the process and how to get started?",
   },
   "debt-management": {
     type: "service",
     service: "debt-management",
-    heading: "Inquire about Debt Management",
-    subheading: "Stop collection calls. We negotiate to cut balances and build a payoff strategy.",
+    heading: "Inquire about Credit Profile Optimization",
+    subheading: "Strategic approach to improving your credit profile over time.",
     planName: "",
     price: "",
     period: "",
     features: [],
     dropdownLabel: "",
-    defaultMessage: "Hi, I'd like to learn more about Debt Management. Could you walk me through how the negotiation process works and how to get started?",
-  },
-  "financial-literacy": {
-    type: "service",
-    service: "financial-literacy",
-    heading: "Inquire about Financial Literacy",
-    subheading: "Learn how credit really works with one-on-one sessions and workshops.",
-    planName: "",
-    price: "",
-    period: "",
-    features: [],
-    dropdownLabel: "",
-    defaultMessage: "Hi, I'd like to learn more about Financial Literacy sessions. Could you share what's covered and how to sign up?",
+    defaultMessage: "Hi, I'd like to learn more about Credit Profile Optimization. Could you walk me through how it works and how to get started?",
   },
   consulting: {
     type: "service",
     service: "consulting",
-    heading: "Inquire about Expert Consulting",
-    subheading: "Direct access to an experienced credit professional for any financial question.",
+    heading: "Inquire about Credit Mentoring",
+    subheading: "Get answers to any credit question from experienced professionals.",
     planName: "",
     price: "",
     period: "",
     features: [],
     dropdownLabel: "",
-    defaultMessage: "Hi, I'd like to learn more about Expert Consulting. Could you share availability and how to schedule a session?",
+    defaultMessage: "Hi, I'd like to learn more about Credit Mentoring. Could you share availability and how to schedule a session?",
+  },
+  "credit-monitoring": {
+    type: "service",
+    service: "credit-monitoring",
+    heading: "Inquire about Credit Monitoring",
+    subheading: "Stay on top of your credit with ongoing monitoring and alerts.",
+    planName: "",
+    price: "",
+    period: "",
+    features: [],
+    dropdownLabel: "",
+    defaultMessage: "Hi, I'd like to learn more about the Credit Monitoring service. Could you share what's included and how to sign up?",
   },
 };
 
@@ -440,9 +373,9 @@ export default function Contact() {
 
               <div className="space-y-5 mb-10">
                 {[
-                  { icon: "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z", title: "30-Minute Free Call", desc: "Discuss your situation with zero commitment" },
+                  { icon: "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z", title: "30-Minute Consultation", desc: "Discuss your situation with zero commitment" },
                   { icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z", title: "FCRA Compliant", desc: "Fully protected under federal credit laws" },
-                  { icon: "M13 7h8m0 0v8m0-8l-8 8-4-4-6 6", title: "Average 120+ Point Increase", desc: "Our clients see real, measurable results" },
+                  { icon: "M15 12a3 3 0 11-6 0 3 3 0 016 0zM2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z", title: "Credit Monitoring", desc: "We can send you a breakdown of your credit profile" },
                 ].map((item) => (
                   <div key={item.title} className="flex items-start gap-4">
                     <div className="shrink-0 w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center">
@@ -683,10 +616,10 @@ export default function Contact() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
               <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 text-foreground">
-              Based in New York. Serving Clients in All 50 States.
+              Serving Clients Nationwide
             </h2>
             <p className="font-body text-gray-500 max-w-2xl mx-auto">
-              Based in New York, working with clients across all 50 states. Phone and video consultations available.
+              We work with clients across all 50 states. Phone, video, and in-person consultations available.
             </p>
           </div>
           <div className="relative overflow-hidden border border-gray-200">
