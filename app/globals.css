@@ -548,6 +548,13 @@ body {
   display: none;
 }
 
+/* Select dropdown highlight — match project primary theme */
+[data-slot="select-item"]:focus,
+[data-slot="select-item"][data-focus] {
+  background-color: color-mix(in srgb, var(--primary) 25%, transparent) !important;
+  color: var(--primary) !important;
+}
+
 /* Loading animations */
 @keyframes spin-slow {
   from { transform: rotate(0deg); }
