@@ -6,15 +6,15 @@ import { pricingFaqs } from "@/lib/faqs";
 const SITE_URL = process.env.SITE_URL || "https://www.newlifeconsulting.com";
 
 export const metadata: Metadata = {
-  title: "Pricing | Credit Consulting That Fits Your Budget",
+  title: "Pricing | Service Tiers Coming Soon",
   description:
-    "Transparent pricing for credit consulting. Credit assessment for $99, repair programs from $299/mo. No hidden fees, no surprises.",
+    "New service tiers coming soon. Do-it-yourself e-book, 30-day rebate program, and 1-on-1 mentorship. Schedule a consultation to get started.",
   openGraph: {
-    title: "Pricing | Credit Consulting That Fits Your Budget",
+    title: "Pricing | Service Tiers Coming Soon",
     description:
-      "Transparent pricing for credit consulting. No hidden fees, no surprises.",
+      "New service tiers coming soon. Schedule a consultation to get started.",
     url: `${SITE_URL}/pricing`,
-    images: [{ url: `${SITE_URL}/api/og?title=Pricing&subtitle=Transparent%20Pricing%20for%20Credit%20Consulting&image=/images/Screenshot_20260503_114017_Telegram.jpg`, width: 1200, height: 630 }],
+    images: [{ url: `${SITE_URL}/api/og?title=Pricing&subtitle=Service%20Tiers%20Coming%20Soon&image=/images/Screenshot_20260503_114017_Telegram.jpg`, width: 1200, height: 630 }],
   },
 };
 
