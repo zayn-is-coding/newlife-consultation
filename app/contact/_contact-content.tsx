@@ -2,7 +2,7 @@
 
 import { useState, FormEvent, useCallback, useRef, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
-import toast, { Toaster } from "react-hot-toast";
+import toast from "react-hot-toast";
 import Button from "../components/Button";
 import SuccessModal from "../components/SuccessModal";
 import CharGauge from "../components/CharGauge";
@@ -317,7 +317,6 @@ export default function Contact() {
 
   return (
     <div className="flex flex-col">
-      <Toaster position="top-right" toastOptions={{ duration: 4000 }} />
       <SuccessModal open={showSuccess} onClose={() => setShowSuccess(false)} name={submittedName} planName={planConfig?.planName} />
 
       {/* 1. Page Header */}
