@@ -12,7 +12,7 @@ export default function NewsletterPopup() {
   const [status, setStatus] = useState<"idle" | "submitting">("idle");
 
   useEffect(() => {
-    if (sessionStorage.getItem(DISMISSED_KEY)) return;
+    if (localStorage.getItem(DISMISSED_KEY)) return;
 
     const timer = setTimeout(() => setOpen(true), 4000);
     return () => clearTimeout(timer);
@@ -20,7 +20,7 @@ export default function NewsletterPopup() {
 
   function dismiss() {
     setOpen(false);
-    sessionStorage.setItem(DISMISSED_KEY, "1");
+    localStorage.setItem(DISMISSED_KEY, "1");
   }
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -48,7 +48,7 @@ export default function NewsletterPopup() {
 
       toast.dismiss(loadingToast);
       toast.success("You're in! Check your inbox for a welcome gift.");
-      sessionStorage.setItem(DISMISSED_KEY, "1");
+      localStorage.setItem(DISMISSED_KEY, "1");
       setOpen(false);
       setEmail("");
     } catch {
