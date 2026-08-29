@@ -75,7 +75,7 @@ export default function Footer() {
               {[
                 { label: "About Us", href: "/about" },
                 { label: "Pricing", href: "/pricing" },
-                { label: "Contact", href: "/contact" },
+                { label: "Contact Us", href: "/contact" },
                 { label: "FAQ", href: "/pricing" },
               ].map((item) => (
                 <li key={item.label}>

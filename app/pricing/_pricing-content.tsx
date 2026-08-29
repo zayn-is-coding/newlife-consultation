@@ -9,13 +9,12 @@ export default function Pricing() {
   return (
     <div className="flex flex-col">
       {/* 1. Page Header */}
-      <section className="relative py-24 px-4 hero-gradient bg-linear-to-br from-primary via-primary-dark to-primary text-white overflow-hidden">
+      <section className="relative py-24 px-4 bg-primary text-white overflow-hidden">
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-96 h-96 bg-white/5 rounded-full blur-3xl" />
-          <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-secondary/10 rounded-full blur-3xl" />
         </div>
         <div className="max-w-7xl mx-auto text-center relative z-10">
-          <span className="inline-block px-4 py-2 bg-white/10 rounded-full font-body text-sm font-medium mb-6 backdrop-blur-sm border border-white/20 animate-slide-up">
+          <span className="inline-block px-4 py-2 bg-white/10 rounded-full font-body text-sm font-medium mb-6 backdrop-blur-sm animate-slide-up">
             Coming Soon
           </span>
           <h1 className="font-display text-4xl md:text-6xl font-bold mb-6 animate-slide-up-delay">Service Tiers & Pricing</h1>

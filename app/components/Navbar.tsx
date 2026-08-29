@@ -3,15 +3,16 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
+import { updateSearchParam } from "@/lib/search-params";
 import Button from "./Button";
 import Magnetic from "./Magnetic";
 
 const navLinks = [
   { href: "/", label: "Home" },
-  { href: "/services", label: "Services" },
-  { href: "/about", label: "About" },
+  { href: "/services", label: "Our Services" },
+  { href: "/about", label: "About Us" },
   { href: "/pricing", label: "Pricing" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 export default function Navbar() {
@@ -72,7 +73,15 @@ export default function Navbar() {
             </ul>
 
             {/* Desktop CTA */}
-            <div className="hidden md:block">
+            <div className="hidden md:flex items-center gap-3">
+              <Magnetic strength={2}>
+                <button
+                  onClick={() => updateSearchParam("intake", "true")}
+                  className="px-4 py-2 rounded-lg font-body text-sm font-medium text-primary border-2 border-primary/20 hover:bg-primary/5 hover:border-primary/40 transition-all duration-200 cursor-pointer"
+                >
+                  Intake Form
+                </button>
+              </Magnetic>
               <Magnetic strength={2}>
                 <Button href="/booking" variant="primary" size="sm" className="btn-nav">
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -142,7 +151,14 @@ export default function Navbar() {
           })}
         </ul>
 
-        <div className="mt-auto">
+        <div className="mt-auto space-y-3">
+          <Link
+            href="/intake-form"
+            onClick={() => setMobileOpen(false)}
+            className="block w-full px-4 py-3 rounded-lg font-body font-medium text-primary border-2 border-primary/20 hover:bg-primary/5 hover:border-primary/40 transition-all duration-200 text-center cursor-pointer"
+          >
+            Intake Form
+          </Link>
           <Button href="/booking" variant="primary" fullWidth className="btn-nav">
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
