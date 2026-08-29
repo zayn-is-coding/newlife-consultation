@@ -10,9 +10,9 @@ export default function ToastProvider() {
       toastOptions={{
         duration: 4000,
         style: {
-          background: "hsl(var(--card))",
-          color: "hsl(var(--card-foreground))",
-          border: "1px solid hsl(var(--border))",
+          background: "#ffffff",
+          color: "#1e293b",
+          border: "1px solid #e2e8f0",
           borderRadius: "12px",
           padding: "12px 16px",
           fontSize: "14px",
@@ -20,14 +20,14 @@ export default function ToastProvider() {
         },
         success: {
           iconTheme: {
-            primary: "hsl(142, 76%, 36%)",
-            secondary: "hsl(142, 76%, 96%)",
+            primary: "#16a34a",
+            secondary: "#f0fdf4",
           },
         },
         error: {
           iconTheme: {
-            primary: "hsl(0, 84%, 60%)",
-            secondary: "hsl(0, 84%, 96%)",
+            primary: "#ef4444",
+            secondary: "#fef2f2",
           },
         },
       }}
