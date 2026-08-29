@@ -5,6 +5,7 @@ import toast from "react-hot-toast";
 import Button from "./Button";
 
 const DISMISSED_KEY = "nl_newsletter_dismissed";
+const SUBSCRIBED_KEY = "nl_newsletter_subscribed";
 
 export default function NewsletterPopup() {
   const [open, setOpen] = useState(false);
@@ -49,6 +50,7 @@ export default function NewsletterPopup() {
       toast.dismiss(loadingToast);
       toast.success("You're in! Check your inbox for a welcome gift.");
       localStorage.setItem(DISMISSED_KEY, "1");
+      localStorage.setItem(SUBSCRIBED_KEY, "1");
       setOpen(false);
       setEmail("");
     } catch {
