@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { updateSearchParam } from "@/lib/search-params";
+import { MYFREESCORE_LOGIN_URL } from "@/lib/links";
 import Button from "./Button";
 import Magnetic from "./Magnetic";
 
@@ -74,6 +75,19 @@ export default function Navbar() {
 
             {/* Desktop CTA */}
             <div className="hidden md:flex items-center gap-3">
+              <Magnetic strength={2}>
+                <Button
+                  href={MYFREESCORE_LOGIN_URL}
+                  variant="outline"
+                  size="sm"
+                  className="btn-nav"
+                >
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                  </svg>
+                  Log In
+                </Button>
+              </Magnetic>
               <Magnetic strength={2}>
                 <button
                   onClick={() => updateSearchParam("intake", "true")}
@@ -152,6 +166,15 @@ export default function Navbar() {
         </ul>
 
         <div className="mt-auto space-y-3">
+          <a
+            href={MYFREESCORE_LOGIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMobileOpen(false)}
+            className="block w-full px-4 py-3 rounded-lg font-body font-medium text-primary border-2 border-primary/20 hover:bg-primary/5 hover:border-primary/40 transition-all duration-200 text-center cursor-pointer"
+          >
+            Log In
+          </a>
           <Link
             href="/intake-form"
             onClick={() => setMobileOpen(false)}

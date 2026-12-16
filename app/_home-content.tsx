@@ -11,6 +11,7 @@ import Parallax from "./components/Parallax";
 import FaqAccordion from "./components/FaqAccordion";
 import ReviewsCarousel from "./components/ReviewsCarousel";
 import { homeFaqs } from "@/lib/faqs";
+import { MYFREESCORE_LOGIN_URL } from "@/lib/links";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -56,7 +57,10 @@ export default function Home() {
                   <Button href="/contact" className="max-sm:w-full" variant="primary" size="lg">Update your credit score</Button>
                 </Magnetic>
                 <Magnetic strength={1.5}>
-                  <Button href="/services" className="max-sm:w-full" variant="outline" size="lg">Our Services</Button>
+                  <Button href={MYFREESCORE_LOGIN_URL} className="max-sm:w-full" variant="outline" size="lg">Log In to Your Score</Button>
+                </Magnetic>
+                <Magnetic strength={1.5}>
+                  <Button href="/services" className="max-sm:w-full" variant="ghost" size="lg">Our Services</Button>
                 </Magnetic>
               </div>
             </div>

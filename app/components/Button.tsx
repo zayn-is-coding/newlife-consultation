@@ -42,6 +42,13 @@ export default function Button({
   const combinedClassName = `${baseStyles} ${variantStyles[variant]} ${sizeStyles[size]} ${widthStyle} ${className}`.trim();
 
   if (href) {
+    if (href.startsWith("http://") || href.startsWith("https://")) {
+      return (
+        <a href={href} target="_blank" rel="noopener noreferrer" className={combinedClassName}>
+          {children}
+        </a>
+      );
+    }
     return (
       <Link href={href} className={combinedClassName}>
         {children}

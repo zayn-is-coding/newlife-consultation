@@ -3,6 +3,7 @@
 import Button from "../components/Button";
 import FaqAccordion from "../components/FaqAccordion";
 import { pricingFaqs } from "@/lib/faqs";
+import { STRIPE_PAYMENT_LINK_URL } from "@/lib/links";
 import Magnetic from "../components/Magnetic";
 
 export default function Pricing() {
@@ -15,24 +16,21 @@ export default function Pricing() {
         </div>
         <div className="max-w-7xl mx-auto text-center relative z-10">
           <span className="inline-block px-4 py-2 bg-white/10 rounded-full font-body text-sm font-medium mb-6 backdrop-blur-sm animate-slide-up">
-            Coming Soon
+            Simple, Transparent Pricing
           </span>
           <h1 className="font-display text-4xl md:text-6xl font-bold mb-6 animate-slide-up-delay">Service Tiers & Pricing</h1>
           <p className="font-body text-xl text-blue-100 max-w-2xl mx-auto animate-slide-up-delay-2">
-            We&apos;re building new service tiers designed to meet you where you are. Stay tuned.
+            Choose the tier that fits where you are today.
           </p>
         </div>
       </section>
 
-      {/* 2. Coming Soon Tiers */}
+      {/* 2. Service Tiers */}
       <section className="py-20 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8">
             {/* Tier 1 - DIY E-Book */}
             <div className="bg-muted rounded-2xl p-8 sm:p-10 text-center flex flex-col relative border border-gray-200 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.08)]">
-              <div className="absolute top-4 right-4 bg-gray-200 text-gray-600 px-3 py-1 text-xs rounded-full font-semibold font-body">
-                Coming Soon
-              </div>
               <h3 className="font-display font-semibold text-xl mb-2 text-primary">Do-It-Yourself E-Book</h3>
               <p className="font-body text-muted-foreground mb-4">Self-guided credit education</p>
               <div className="font-display text-5xl font-bold mb-6 text-secondary">TBD</div>
@@ -70,14 +68,11 @@ export default function Pricing() {
                   <span>FCRA rights overview</span>
                 </li>
               </ul>
-              <Button href="/contact" variant="outline" fullWidth disabled>Notify Me</Button>
+              <Button href={STRIPE_PAYMENT_LINK_URL} variant="primary" fullWidth>Buy Now</Button>
             </div>
 
             {/* Tier 2 - 30 Day Rebate */}
             <div className="bg-muted rounded-2xl p-8 sm:p-10 text-center flex flex-col relative border border-gray-200 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.08)]">
-              <div className="absolute top-4 right-4 bg-gray-200 text-gray-600 px-3 py-1 text-xs rounded-full font-semibold font-body">
-                Coming Soon
-              </div>
               <h3 className="font-display font-semibold text-xl mb-2 text-primary">30-Day Rebate Program</h3>
               <p className="font-body text-muted-foreground mb-4">Try it risk-free for 30 days</p>
               <div className="font-display text-5xl font-bold mb-6 text-secondary">TBD</div>
@@ -115,14 +110,11 @@ export default function Pricing() {
                   <span>Guided dispute process</span>
                 </li>
               </ul>
-              <Button href="/contact" variant="outline" fullWidth disabled>Notify Me</Button>
+              <Button href={STRIPE_PAYMENT_LINK_URL} variant="primary" fullWidth>Buy Now</Button>
             </div>
 
             {/* Tier 3 - 1-on-1 Mentorship */}
             <div className="bg-muted rounded-2xl p-8 sm:p-10 text-center flex flex-col relative border border-gray-200 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.08)]">
-              <div className="absolute top-4 right-4 bg-gray-200 text-gray-600 px-3 py-1 text-xs rounded-full font-semibold font-body">
-                Coming Soon
-              </div>
               <h3 className="font-display font-semibold text-xl mb-2 text-primary">1-on-1 Mentorship</h3>
               <p className="font-body text-muted-foreground mb-4">Ongoing credit mentoring</p>
               <div className="font-display text-5xl font-bold mb-6 text-secondary">TBD</div>
@@ -160,7 +152,7 @@ export default function Pricing() {
                   <span>Long-term credit strategy</span>
                 </li>
               </ul>
-              <Button href="/contact" variant="outline" fullWidth disabled>Notify Me</Button>
+              <Button href={STRIPE_PAYMENT_LINK_URL} variant="primary" fullWidth>Buy Now</Button>
             </div>
           </div>
         </div>
@@ -173,7 +165,7 @@ export default function Pricing() {
             Ready to Get Started Now?
           </h2>
           <p className="font-body text-lg text-gray-500 mb-12 max-w-2xl mx-auto">
-            While our new tiers are being finalized, schedule a consultation to discuss your credit situation. We&apos;ll provide a personalized assessment and breakdown of next steps.
+            Prefer to talk it through first? Schedule a consultation to discuss your credit situation. We&apos;ll provide a personalized assessment and breakdown of next steps.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Magnetic>
